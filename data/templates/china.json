@@ -1,0 +1,1075 @@
+{
+  "id": "china",
+  "label": "中国人民解放军（东部方向）",
+  "country": "CHN",
+  "side": "red",
+  "description": "解放军典型编成：集团军 → 合成旅 → 合成营，海军驱逐舰支队，空军航空兵师/轰炸机师。",
+  "units": [
+    {
+      "name": "第71集团军",
+      "type": "army",
+      "symbol": "mechanized",
+      "branch": "army",
+      "personnel": 45000,
+      "commander": "",
+      "garrison": "江苏 徐州",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "重型合成旅",
+          "type": "brigade",
+          "symbol": "armor",
+          "branch": "army",
+          "personnel": 4500,
+          "commander": "",
+          "garrison": "江苏 徐州",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "合成营（坦克）",
+              "type": "battalion",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 500,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "99A 主战坦克",
+                  "authorized": 28,
+                  "onHand": 28
+                },
+                {
+                  "name": "04A 步战车",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（机步）",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "04A 步战车",
+                  "authorized": 30,
+                  "onHand": 30
+                },
+                {
+                  "name": "99A 主战坦克",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（炮兵）",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 450,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "07式122mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                },
+                {
+                  "name": "PHL-11 火箭炮",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（防空）",
+              "type": "battalion",
+              "symbol": "airdefense",
+              "branch": "army",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "09式双35自行高炮",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "红旗-17 防空导弹",
+                  "authorized": 4,
+                  "onHand": 4
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "侦察营",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 320,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "08式轮式装甲车",
+                  "authorized": 20,
+                  "onHand": 20
+                },
+                {
+                  "name": "无侦-7 无人机",
+                  "authorized": 2,
+                  "onHand": 2
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "作战支援营",
+              "type": "battalion",
+              "symbol": "engineer",
+              "branch": "army",
+              "personnel": 400,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "装甲工程车",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "架桥车",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "后勤保障营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 500,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "重型运输车",
+                  "authorized": 110,
+                  "onHand": 108
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "中型合成旅",
+          "type": "brigade",
+          "symbol": "mechanized",
+          "branch": "army",
+          "personnel": 4200,
+          "commander": "",
+          "garrison": "安徽 蚌埠",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "合成营（机步）",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "08式轮式步战车",
+                  "authorized": 30,
+                  "onHand": 30
+                },
+                {
+                  "name": "11式105mm突击炮",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（机步）",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "08式轮式步战车",
+                  "authorized": 30,
+                  "onHand": 29
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（炮兵）",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 450,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "07式122mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（防空）",
+              "type": "battalion",
+              "symbol": "airdefense",
+              "branch": "army",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "09式双35自行高炮",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "侦察营",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 320,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "08式轮式装甲车",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "后勤保障营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 500,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "中型运输车",
+                  "authorized": 100,
+                  "onHand": 98
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "轻型合成旅",
+          "type": "brigade",
+          "symbol": "infantry",
+          "branch": "army",
+          "personnel": 3800,
+          "commander": "",
+          "garrison": "福建 福州",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "合成营（轻装）",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 650,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "猛士 突击车",
+                  "authorized": 30,
+                  "onHand": 30
+                },
+                {
+                  "name": "120mm 迫击炮",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（轻装）",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 650,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "猛士 突击车",
+                  "authorized": 30,
+                  "onHand": 30
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（炮兵）",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "PCL-161 122mm车载榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "合成营（防空）",
+              "type": "battalion",
+              "symbol": "airdefense",
+              "branch": "army",
+              "personnel": 320,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "便携式防空导弹",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "侦察营",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "猛士 突击车",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "后勤保障营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 450,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轻型运输车",
+                  "authorized": 90,
+                  "onHand": 88
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "陆航旅",
+          "type": "brigade",
+          "symbol": "helicopter",
+          "branch": "army",
+          "personnel": 1500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "直-10 武装直升机",
+              "authorized": 12,
+              "onHand": 12
+            },
+            {
+              "name": "直-19 武装直升机",
+              "authorized": 12,
+              "onHand": 12
+            },
+            {
+              "name": "直-8 运输直升机",
+              "authorized": 6,
+              "onHand": 6
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "火箭炮旅",
+          "type": "brigade",
+          "symbol": "rocket",
+          "branch": "army",
+          "personnel": 1600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "PHL-191 远程火箭炮",
+              "authorized": 18,
+              "onHand": 18
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "防空旅",
+          "type": "brigade",
+          "symbol": "airdefense",
+          "branch": "army",
+          "personnel": 1800,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "红旗-9B 防空系统",
+              "authorized": 6,
+              "onHand": 6
+            },
+            {
+              "name": "红旗-16 防空系统",
+              "authorized": 4,
+              "onHand": 4
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "特种作战旅",
+          "type": "brigade",
+          "symbol": "special",
+          "branch": "army",
+          "personnel": 1200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "猛士 突击车",
+              "authorized": 40,
+              "onHand": 40
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "电子对抗旅",
+          "type": "brigade",
+          "symbol": "ew",
+          "branch": "army",
+          "personnel": 1000,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "电子对抗装备",
+              "authorized": 20,
+              "onHand": 20
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "工兵旅",
+          "type": "brigade",
+          "symbol": "engineer",
+          "branch": "army",
+          "personnel": 1400,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "装甲工程车",
+              "authorized": 24,
+              "onHand": 24
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "后勤保障旅",
+          "type": "brigade",
+          "symbol": "logistics",
+          "branch": "support",
+          "personnel": 2600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "重型运输车",
+              "authorized": 300,
+              "onHand": 290
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "东部战区海军",
+      "type": "flotilla",
+      "symbol": "navy_surface",
+      "branch": "navy",
+      "personnel": 28000,
+      "commander": "",
+      "garrison": "浙江 宁波",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "驱逐舰支队",
+          "type": "navalsquadron",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 2200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "055型驱逐舰 101 南昌舰",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鹰击-21 反舰导弹",
+                  "authorized": 16,
+                  "onHand": 16
+                },
+                {
+                  "name": "海红旗-9 舰空导弹",
+                  "authorized": 64,
+                  "onHand": 64
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "052D型驱逐舰 172 昆明舰",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 280,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鹰击-18 反舰导弹",
+                  "authorized": 8,
+                  "onHand": 8
+                },
+                {
+                  "name": "海红旗-9 舰空导弹",
+                  "authorized": 56,
+                  "onHand": 56
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "052D型驱逐舰 173 长沙舰",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 280,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鹰击-18 反舰导弹",
+                  "authorized": 8,
+                  "onHand": 8
+                },
+                {
+                  "name": "海红旗-9 舰空导弹",
+                  "authorized": 56,
+                  "onHand": 56
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "054A型护卫舰 546 盐城舰",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鹰击-83 反舰导弹",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "054A型护卫舰 548 益阳舰",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鹰击-83 反舰导弹",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "潜艇支队",
+          "type": "navalsquadron",
+          "symbol": "navy_sub",
+          "branch": "navy",
+          "personnel": 900,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "093B型攻击核潜艇 ×2",
+              "type": "ship",
+              "symbol": "navy_sub",
+              "branch": "navy",
+              "personnel": 150,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鱼-10 鱼雷",
+                  "authorized": 24,
+                  "onHand": 24
+                },
+                {
+                  "name": "鹰击-18 潜射导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "海军航空兵师",
+          "type": "airdivision",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 2400,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "歼击机团",
+              "type": "wing",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "歼-16 战斗机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "轰炸机团",
+              "type": "wing",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轰-6K 轰炸机",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "鹰击-12 空射反舰导弹",
+                  "authorized": 48,
+                  "onHand": 48
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "东部战区空军",
+      "type": "airforce",
+      "symbol": "aviation",
+      "branch": "air",
+      "personnel": 30000,
+      "commander": "",
+      "garrison": "江苏 南京",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "航空兵师",
+          "type": "airdivision",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 3200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "歼-20 大队",
+              "type": "group",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "歼-20 战斗机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "歼-16 大队",
+              "type": "group",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "歼-16 战斗机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "歼-10C 大队",
+              "type": "group",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "歼-10C 战斗机",
+                  "authorized": 12,
+                  "onHand": 11
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "轰炸机师",
+          "type": "airdivision",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 2600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "轰-6K 大队",
+              "type": "group",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 400,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轰-6K 轰炸机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "轰-6N 大队",
+              "type": "group",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 400,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轰-6N 轰炸机",
+                  "authorized": 12,
+                  "onHand": 10
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "防空导弹旅",
+          "type": "brigade",
+          "symbol": "airdefense",
+          "branch": "army",
+          "personnel": 1500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "红旗-9 防空系统",
+              "authorized": 6,
+              "onHand": 6
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "雷达旅",
+          "type": "brigade",
+          "symbol": "radar",
+          "branch": "air",
+          "personnel": 900,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "远程警戒雷达",
+              "authorized": 8,
+              "onHand": 8
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "_note": "本模板为典型编制参考示意（人员与装备数量为概略值），请按实际需求自行修改。"
+}

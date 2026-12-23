@@ -1,0 +1,16 @@
+{
+  "name": "新项目",
+  "version": 1,
+  "createdAt": "2026-12-16 15:57:51",
+  "updatedAt": "2026-12-16 15:57:51",
+  "theme": {
+    "preset": "light",
+    "custom": {}
+  },
+  "view": {
+    "layout": "down",
+    "chartZoom": 1
+  },
+  "maps": [],
+  "activeMapId": ""
+}

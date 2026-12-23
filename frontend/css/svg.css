@@ -1,0 +1,41 @@
+/* SVG 渲染样式（架构图 + 地图）。单独成文件，便于导出 PNG / 离线 HTML 时整体内联 */
+.node-card { cursor: pointer; }
+.node-card .card-bg { fill: var(--card); stroke: var(--card-border); stroke-width: 1.2; }
+.node-card:hover .card-bg { stroke: var(--accent); }
+.node-card.selected .card-bg { stroke: var(--accent); stroke-width: 2.4; }
+.node-card.drop-target .card-bg { stroke: var(--ok); stroke-width: 2.6; stroke-dasharray: 6 4; }
+.node-card.dragging { opacity: .45; }
+.node-card .t-name { font-size: 13px; font-weight: 600; fill: var(--text); font-family: var(--font); }
+.node-card .t-meta { font-size: 11px; fill: var(--text-2); font-family: var(--font); }
+.node-card .t-type { font-size: 11px; fill: var(--text-2); font-family: var(--font); }
+.node-card .t-equip { font-size: 10.5px; fill: var(--text-2); font-family: var(--font); }
+.edge { fill: none; stroke: var(--line); stroke-width: 1.4; }
+.twist-btn { cursor: pointer; }
+.twist-btn .twist-bg { fill: var(--bg-2); stroke: var(--line); stroke-width: 1.2; }
+.twist-btn:hover .twist-bg { stroke: var(--accent); fill: var(--accent); }
+.twist-btn:hover text { fill: var(--accent-text); }
+.twist-btn text {
+  font-size: 11px; fill: var(--text-2); text-anchor: middle; dominant-baseline: central;
+  font-family: var(--font);
+}
+
+.map-unit { cursor: move; }
+.map-unit .sel-ring { fill: none; stroke: transparent; }
+.map-unit.selected .sel-ring { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 3; }
+.map-unit.dragging { opacity: .6; }
+.map-label {
+  font-size: 11px; fill: var(--text); paint-order: stroke; stroke: var(--bg-2); stroke-width: 3px;
+  font-family: var(--font);
+}
+.cmd-line { stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; opacity: .85; }
+.map-grid line { stroke: var(--line); stroke-width: .9; opacity: .65; }
+.map-grid text {
+  font-size: 11px; fill: var(--text); font-family: var(--font);
+  paint-order: stroke; stroke: var(--bg-2); stroke-width: 3px;
+}
+.map-image { image-rendering: auto; }
+
+/* 自由摆放标记与落点指示 */
+.node-card.free .card-bg { stroke-dasharray: 6 3; }
+.node-card .free-pin { fill: var(--accent); stroke: var(--card); stroke-width: 1.5; }
+.drop-line { stroke: var(--ok); stroke-width: 3; stroke-linecap: round; }

@@ -1,0 +1,1050 @@
+{
+  "id": "japan",
+  "label": "日本自卫队",
+  "country": "JPN",
+  "side": "blue",
+  "description": "日本自卫队典型编成：陆自师团/旅团 + 普通科连队，海自护卫舰队/护卫队群，空自航空团/飞行队。",
+  "units": [
+    {
+      "name": "陆上自卫队",
+      "type": "command",
+      "symbol": "hq",
+      "branch": "joint",
+      "personnel": 150000,
+      "commander": "",
+      "garrison": "东京 练马",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第7师团",
+          "type": "division",
+          "symbol": "mechanized",
+          "branch": "army",
+          "personnel": 7000,
+          "commander": "",
+          "garrison": "北海道 千岁",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第71普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [],
+              "custom": [],
+              "notes": "",
+              "children": [
+                {
+                  "name": "第1普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第2普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第3普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 15
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "第72普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [],
+              "custom": [],
+              "notes": "",
+              "children": [
+                {
+                  "name": "第1普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第2普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第3普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 14
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "第73普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [],
+              "custom": [],
+              "notes": "",
+              "children": [
+                {
+                  "name": "第1普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第2普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 15
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                },
+                {
+                  "name": "第3普通科大队",
+                  "type": "battalion",
+                  "symbol": "infantry",
+                  "branch": "army",
+                  "personnel": 350,
+                  "commander": "",
+                  "garrison": "",
+                  "readiness": "现役",
+                  "equipment": [
+                    {
+                      "name": "89式装甲战斗车",
+                      "authorized": 16,
+                      "onHand": 16
+                    }
+                  ],
+                  "custom": [],
+                  "notes": "",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "第7战车连队",
+              "type": "regiment",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 900,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "10式主战坦克",
+                  "authorized": 30,
+                  "onHand": 30
+                },
+                {
+                  "name": "90式主战坦克",
+                  "authorized": 30,
+                  "onHand": 28
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第7野战炮兵连队",
+              "type": "regiment",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "99式155mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                },
+                {
+                  "name": "96式120mm自行迫击炮",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第7高射特科连队",
+              "type": "regiment",
+              "symbol": "airdefense",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "87式35mm自行高炮",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "03式中程防空导弹",
+                  "authorized": 4,
+                  "onHand": 4
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第7侦察战斗大队",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 350,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "87式装甲侦察车",
+                  "authorized": 16,
+                  "onHand": 16
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第7后方支援连队",
+              "type": "regiment",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 900,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "73式大型卡车",
+                  "authorized": 120,
+                  "onHand": 118
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第7飞行队",
+              "type": "squadron",
+              "symbol": "helicopter",
+              "branch": "army",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "UH-1J 直升机",
+                  "authorized": 8,
+                  "onHand": 8
+                },
+                {
+                  "name": "OH-1 观测直升机",
+                  "authorized": 4,
+                  "onHand": 4
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第9旅团",
+          "type": "brigade",
+          "symbol": "infantry",
+          "branch": "army",
+          "personnel": 4000,
+          "commander": "",
+          "garrison": "青森县 青森",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第5普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "89式装甲战斗车",
+                  "authorized": 16,
+                  "onHand": 16
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第39普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轻型装甲机动车",
+                  "authorized": 24,
+                  "onHand": 24
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第38普通科连队",
+              "type": "regiment",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 1100,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "轻型装甲机动车",
+                  "authorized": 24,
+                  "onHand": 24
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第9后方支援连队",
+              "type": "regiment",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "73式大型卡车",
+                  "authorized": 90,
+                  "onHand": 88
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第1混成团（冲绳）",
+          "type": "regiment",
+          "symbol": "infantry",
+          "branch": "army",
+          "personnel": 1800,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "轻型装甲机动车",
+              "authorized": 40,
+              "onHand": 40
+            },
+            {
+              "name": "96式120mm自行迫击炮",
+              "authorized": 8,
+              "onHand": 8
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第15直升机团",
+          "type": "wing",
+          "symbol": "helicopter",
+          "branch": "army",
+          "personnel": 600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "UH-60J 黑鹰",
+              "authorized": 12,
+              "onHand": 12
+            },
+            {
+              "name": "CH-47J 支奴干",
+              "authorized": 6,
+              "onHand": 6
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "护卫舰队",
+      "type": "flotilla",
+      "symbol": "navy_surface",
+      "branch": "navy",
+      "personnel": 9000,
+      "commander": "",
+      "garrison": "神奈川 横须贺",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第1护卫队群",
+          "type": "navalsquadron",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 2000,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "出云号直升机搭载型护卫舰 DDH-183",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 470,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-35B 舰载战斗机",
+                  "authorized": 12,
+                  "onHand": 8
+                },
+                {
+                  "name": "SH-60K 反潜直升机",
+                  "authorized": 14,
+                  "onHand": 14
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "加贺号直升机搭载型护卫舰 DDH-184",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 470,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-35B 舰载战斗机",
+                  "authorized": 12,
+                  "onHand": 6
+                },
+                {
+                  "name": "SH-60K 反潜直升机",
+                  "authorized": 14,
+                  "onHand": 14
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第2护卫队群",
+          "type": "navalsquadron",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 1800,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "爱宕号宙斯盾护卫舰 DDG-177",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "标准-2 舰空导弹",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "足柄号宙斯盾护卫舰 DDG-178",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "标准-2 舰空导弹",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "秋月号护卫舰 DD-115",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "鱼叉 反舰导弹",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第3护卫队群",
+          "type": "navalsquadron",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 1800,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "金刚号宙斯盾护卫舰 DDG-173",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "标准-2 舰空导弹",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "雾岛号宙斯盾护卫舰 DDG-174",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "标准-2 舰空导弹",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "潜艇舰队",
+          "type": "flotilla",
+          "symbol": "navy_sub",
+          "branch": "navy",
+          "personnel": 2200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "苍龙级潜艇 ×2",
+              "type": "ship",
+              "symbol": "navy_sub",
+              "branch": "navy",
+              "personnel": 180,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "89式鱼雷",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "亲潮级潜艇 ×4",
+              "type": "ship",
+              "symbol": "navy_sub",
+              "branch": "navy",
+              "personnel": 180,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "89式鱼雷",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "航空自卫队",
+      "type": "command",
+      "symbol": "hq",
+      "branch": "air",
+      "personnel": 47000,
+      "commander": "",
+      "garrison": "东京 府中",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第3航空团",
+          "type": "wing",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 1600,
+          "commander": "",
+          "garrison": "青森 三泽",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第302飞行队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 220,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-15J 战斗机",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第305飞行队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 220,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-15J 战斗机",
+                  "authorized": 20,
+                  "onHand": 19
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第1航空团",
+          "type": "wing",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 1600,
+          "commander": "",
+          "garrison": "石川 小松",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第204飞行队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 220,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-15J 战斗机",
+                  "authorized": 20,
+                  "onHand": 20
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第305飞行队（F-35A）",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 220,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-35A 战斗机",
+                  "authorized": 12,
+                  "onHand": 10
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "警戒管制群",
+          "type": "group",
+          "symbol": "radar",
+          "branch": "air",
+          "personnel": 3000,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第1防空警戒管制群",
+              "type": "group",
+              "symbol": "radar",
+              "branch": "air",
+              "personnel": 800,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "固定式防空雷达",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2防空警戒管制群",
+              "type": "group",
+              "symbol": "radar",
+              "branch": "air",
+              "personnel": 800,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "固定式防空雷达",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "航空救难群",
+          "type": "group",
+          "symbol": "helicopter",
+          "branch": "army",
+          "personnel": 1200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "UH-60J 救难中队",
+              "type": "squadron",
+              "symbol": "helicopter",
+              "branch": "army",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "UH-60J 直升机",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "U-125A 救难搜索中队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 150,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "U-125A 搜索机",
+                  "authorized": 4,
+                  "onHand": 4
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_note": "本模板为典型编制参考示意（人员与装备数量为概略值），请按实际需求自行修改。"
+}

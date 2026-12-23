@@ -1,0 +1,1075 @@
+{
+  "id": "usa",
+  "label": "美国武装力量（印太/欧洲方向）",
+  "country": "USA",
+  "side": "blue",
+  "description": "美军典型编成：师 → 三种旅级战斗队（ABCT 重装 / IBCT 轻装 / SBCT 史崔克）+ 航空队 + 航母打击群。",
+  "units": [
+    {
+      "name": "第4机步师",
+      "type": "division",
+      "symbol": "mechanized",
+      "branch": "army",
+      "personnel": 17500,
+      "commander": "",
+      "garrison": "科罗拉多州 卡森堡",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第1装甲旅级战斗队（ABCT）",
+          "type": "brigade",
+          "symbol": "armor",
+          "branch": "army",
+          "personnel": 4700,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第1装甲营",
+              "type": "battalion",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1A2 SEPv3 主战坦克",
+                  "authorized": 44,
+                  "onHand": 44
+                },
+                {
+                  "name": "M2A3 步战车",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2装甲营",
+              "type": "battalion",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1A2 SEPv3 主战坦克",
+                  "authorized": 44,
+                  "onHand": 43
+                },
+                {
+                  "name": "M2A3 步战车",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第3机步营",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 640,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M2A3 步战车",
+                  "authorized": 60,
+                  "onHand": 58
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "骑兵中队（侦察）",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M3A3 骑兵战车",
+                  "authorized": 24,
+                  "onHand": 24
+                },
+                {
+                  "name": "M1117 装甲车",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "装甲炮兵营",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M109A7 155mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "工兵营",
+              "type": "battalion",
+              "symbol": "engineer",
+              "branch": "army",
+              "personnel": 400,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1150 突击破障车",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "旅支援营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 520,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "FMTV 卡车",
+                  "authorized": 120,
+                  "onHand": 118
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "防空连",
+              "type": "company",
+              "symbol": "airdefense",
+              "branch": "army",
+              "personnel": 110,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M-SHORAD 机动近程防空",
+                  "authorized": 4,
+                  "onHand": 4
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "通信连",
+              "type": "company",
+              "symbol": "signal",
+              "branch": "army",
+              "personnel": 120,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "战术通信节点",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第2步兵旅级战斗队（IBCT）",
+          "type": "brigade",
+          "symbol": "infantry",
+          "branch": "army",
+          "personnel": 4400,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第1步兵营",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 800,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M4A1 卡宾枪",
+                  "authorized": 700,
+                  "onHand": 690
+                },
+                {
+                  "name": "标枪 反坦克导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "M120 120mm迫击炮",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2步兵营",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 800,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M4A1 卡宾枪",
+                  "authorized": 700,
+                  "onHand": 685
+                },
+                {
+                  "name": "标枪 反坦克导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第3步兵营",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 800,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M4A1 卡宾枪",
+                  "authorized": 700,
+                  "onHand": 695
+                },
+                {
+                  "name": "标枪 反坦克导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "侦察营",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "JLTV 轻型战术车",
+                  "authorized": 24,
+                  "onHand": 24
+                },
+                {
+                  "name": "RQ-11 无人机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "炮兵营",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M777A2 155mm牵引榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "工兵连",
+              "type": "company",
+              "symbol": "engineer",
+              "branch": "army",
+              "personnel": 150,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "反铲装载机",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "旅支援营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 520,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "FMTV 卡车",
+                  "authorized": 100,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "通信连",
+              "type": "company",
+              "symbol": "signal",
+              "branch": "army",
+              "personnel": 120,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "战术通信节点",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第3史崔克旅级战斗队（SBCT）",
+          "type": "brigade",
+          "symbol": "mechanized",
+          "branch": "army",
+          "personnel": 4500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第1史崔克步兵营",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1126 史崔克装甲车",
+                  "authorized": 44,
+                  "onHand": 43
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2史崔克步兵营",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1126 史崔克装甲车",
+                  "authorized": 44,
+                  "onHand": 44
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第3史崔克步兵营",
+              "type": "battalion",
+              "symbol": "mechanized",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1126 史崔克装甲车",
+                  "authorized": 44,
+                  "onHand": 42
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "骑兵营（侦察）",
+              "type": "battalion",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1128 机动火炮系统",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "M1126 史崔克装甲车",
+                  "authorized": 40,
+                  "onHand": 39
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "炮兵营",
+              "type": "battalion",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 420,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M777A2 155mm牵引榴弹炮",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "反坦克连",
+              "type": "company",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 130,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1134 反坦克导弹车",
+                  "authorized": 9,
+                  "onHand": 9
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "工兵连",
+              "type": "company",
+              "symbol": "engineer",
+              "branch": "army",
+              "personnel": 150,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "M1132 工程车",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "旅支援营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 520,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "FMTV 卡车",
+                  "authorized": 110,
+                  "onHand": 105
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "通信连",
+              "type": "company",
+              "symbol": "signal",
+              "branch": "army",
+              "personnel": 120,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "战术通信节点",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "师属炮兵旅",
+          "type": "brigade",
+          "symbol": "artillery",
+          "branch": "army",
+          "personnel": 2200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "M142 海马斯 火箭炮",
+              "authorized": 18,
+              "onHand": 18
+            },
+            {
+              "name": "M109A7 155mm自行榴弹炮",
+              "authorized": 18,
+              "onHand": 17
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "师属航空旅",
+          "type": "brigade",
+          "symbol": "helicopter",
+          "branch": "army",
+          "personnel": 2600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "AH-64E 阿帕奇",
+              "authorized": 24,
+              "onHand": 23
+            },
+            {
+              "name": "UH-60M 黑鹰",
+              "authorized": 30,
+              "onHand": 29
+            },
+            {
+              "name": "CH-47F 支奴干",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "师属工兵旅",
+          "type": "brigade",
+          "symbol": "engineer",
+          "branch": "army",
+          "personnel": 1600,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "M1150 突击破障车",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "师支援营",
+          "type": "battalion",
+          "symbol": "logistics",
+          "branch": "support",
+          "personnel": 900,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "FMTV 卡车",
+              "authorized": 200,
+              "onHand": 190
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "第8航空队",
+      "type": "airforce",
+      "symbol": "aviation",
+      "branch": "air",
+      "personnel": 15000,
+      "commander": "",
+      "garrison": "路易斯安那州 巴克斯代尔",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第1战斗机联队",
+          "type": "wing",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 2200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第27中队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 240,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-22A 猛禽",
+                  "authorized": 18,
+                  "onHand": 18
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第90中队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 240,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F-15E 攻击鹰",
+                  "authorized": 18,
+                  "onHand": 17
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第2轰炸机联队",
+          "type": "wing",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 2000,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "B-2A 幽灵中队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "B-2A 战略轰炸机",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "B-52H 同温层堡垒中队",
+              "type": "squadron",
+              "symbol": "aviation",
+              "branch": "air",
+              "personnel": 260,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "B-52H 战略轰炸机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第3空中机动联队",
+          "type": "wing",
+          "symbol": "transport",
+          "branch": "support",
+          "personnel": 2400,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "C-17A 中队",
+              "type": "squadron",
+              "symbol": "transport",
+              "branch": "support",
+              "personnel": 260,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "C-17A 运输机",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "KC-135R 加油中队",
+              "type": "squadron",
+              "symbol": "transport",
+              "branch": "support",
+              "personnel": 280,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "KC-135R 加油机",
+                  "authorized": 16,
+                  "onHand": 15
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第七舰队",
+      "type": "fleet",
+      "symbol": "navy_surface",
+      "branch": "navy",
+      "personnel": 20000,
+      "commander": "",
+      "garrison": "日本 横须贺",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第1航母打击群",
+          "type": "taskforce",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 6500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "尼米兹号航空母舰 CVN-68",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 3200,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "F/A-18E/F 舰载战斗机",
+                  "authorized": 44,
+                  "onHand": 44
+                },
+                {
+                  "name": "E-2D 预警机",
+                  "authorized": 4,
+                  "onHand": 4
+                },
+                {
+                  "name": "EA-18G 电子战飞机",
+                  "authorized": 5,
+                  "onHand": 5
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "提康德罗加级巡洋舰 CG-67",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 380,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "MK41 垂直发射单元",
+                  "authorized": 122,
+                  "onHand": 122
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "阿利·伯克级驱逐舰 DDG-82",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "MK41 垂直发射单元",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "阿利·伯克级驱逐舰 DDG-85",
+              "type": "ship",
+              "symbol": "navy_surface",
+              "branch": "navy",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "MK41 垂直发射单元",
+                  "authorized": 96,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "洛杉矶级攻击核潜艇 SSN-773",
+              "type": "ship",
+              "symbol": "navy_sub",
+              "branch": "navy",
+              "personnel": 140,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "战斧 巡航导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                },
+                {
+                  "name": "MK48 鱼雷",
+                  "authorized": 26,
+                  "onHand": 26
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "萨克拉门托级补给舰 AOE-8",
+              "type": "ship",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "舰载补给物资（吨）",
+                  "authorized": 18000,
+                  "onHand": 18000
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_note": "本模板为典型编制参考示意（人员与装备数量为概略值），请按实际需求自行修改。"
+}

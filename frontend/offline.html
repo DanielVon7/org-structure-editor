@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>组织架构编辑器 · 离线查看</title>
+<style>/*{{CSS}}*/</style>
+</head>
+<body>
+<div id="app">
+  <div class="topbar">
+    <span class="brand">组织架构编辑器 · 离线查看</span>
+    <span class="project-name" id="projName"></span>
+    <span class="muted tiny" id="expInfo"></span>
+    <span class="spacer"></span>
+    <div class="btn-group" id="layoutGroup">
+      <button class="btn sm" data-layout="down">纵向</button>
+      <button class="btn sm" data-layout="right">横向</button>
+      <button class="btn sm" data-layout="mind">脑图</button>
+    </div>
+    <button class="btn sm" id="btnExpandAll">全部展开</button>
+    <button class="btn sm" id="btnCollapseAll">全部折叠</button>
+    <button class="btn sm" id="btnFit">适应窗口</button>
+    <button class="btn sm" id="btnExport">导出图片</button>
+  </div>
+  <div class="main">
+    <div class="side left">
+      <div class="side-header"><span>编制大纲</span></div>
+      <div class="side-body" id="outlineHost"></div>
+    </div>
+    <div class="center">
+      <div class="tabs">
+        <div class="tab active" data-view="chart">架构图</div>
+        <div class="tab" data-view="map">地图</div>
+        <span class="spacer"></span>
+        <span class="muted tiny">只读模式：可展开折叠、切换布局、导出图片，不能保存修改</span>
+      </div>
+      <div class="view" id="viewChart"><div id="chartHost" style="position:absolute;inset:0"></div></div>
+      <div class="view hidden" id="viewMap"><div id="mapHost" style="position:absolute;inset:0"></div></div>
+    </div>
+  </div>
+  <div class="statusbar"><span id="stCounts"></span></div>
+</div>
+
+<script>window.WB_OFFLINE = /*{{DATA}}*/;</script>
+<script>/*{{JS}}*/</script>
+<script>
+(function () {
+  'use strict';
+  var D = window.WB_OFFLINE || {};
+  var $ = function (id) { return document.getElementById(id); };
+
+  WB.state.types = D.types || { branches: [], sides: [], levels: [], symbols: [], readiness: [] };
+  WB.state.project = D.project || { name: '未命名', maps: [] };
+  WB.state.folder = WB.state.project.folder || WB.state.project.name;
+  WB.state.order = WB.normalizeOrder(D.order);
+  WB.state.layout = (WB.state.project.view && WB.state.project.view.layout) || 'down';
+  WB.state.readonly = true;   // 离线查看：可展开折叠、切换布局、导出图片，不能改编制
+
+  /* 首次导出的项目自动折叠深层单位，保证打开时架构图可读 */
+  (function () {
+    var p = WB.state.project;
+    if (p.view && p.view.autoCollapse === false) return;
+    if (WB.tree.totals().units <= 12) return;
+    WB.tree.walk(WB.state.order.forces, function (u, parent, f, depth) {
+      if (depth >= 1 && u.children && u.children.length) u.collapsed = true;
+    });
+  })();
+  WB.theme.apply();
+
+  var mapData = {};
+  (D.maps || []).forEach(function (m) { mapData[m.file] = m.dataUrl; });
+  WB.api = { mapUrl: function (folder, file) { return mapData[file] || ''; } };
+
+  /* 未内嵌（超过大小上限）的地图不进入离线地图页，避免出现空白底图 */
+  WB.state.project.maps = (WB.state.project.maps || []).filter(function (m) { return !!mapData[m.file]; });
+  if (WB.state.project.maps.length && !WB.state.project.maps.some(function (m) { return m.id === WB.state.project.activeMapId; })) {
+    WB.state.project.activeMapId = WB.state.project.maps[0].id;
+  }
+  if (!WB.state.project.maps.length) WB.state.project.activeMapId = '';
+
+  var chart = WB.chart.create($('chartHost'));
+  var mapv = WB.mapview.create($('mapHost'));
+  var outline = WB.outline.create($('outlineHost'));
+  WB.chartInstance = chart;
+  WB.mapInstance = mapv;
+
+  $('projName').textContent = WB.state.project.name;
+  $('expInfo').textContent = D.exportedAt ? '导出于 ' + D.exportedAt : '';
+
+  function syncLayout() {
+    Array.prototype.forEach.call($('layoutGroup').children, function (b) {
+      b.classList.toggle('active', b.getAttribute('data-layout') === WB.state.layout);
+    });
+  }
+  function switchView(v) {
+    WB.state.view = v;
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (t) {
+      t.classList.toggle('active', t.getAttribute('data-view') === v);
+    });
+    $('viewChart').classList.toggle('hidden', v !== 'chart');
+    $('viewMap').classList.toggle('hidden', v !== 'map');
+    if (v === 'chart') chart.render(true); else mapv.render(false);
+  }
+
+  Array.prototype.forEach.call($('layoutGroup').children, function (b) {
+    b.addEventListener('click', function () {
+      WB.state.layout = b.getAttribute('data-layout');
+      syncLayout();
+      chart.render(false);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (t) {
+    t.addEventListener('click', function () { switchView(t.getAttribute('data-view')); });
+  });
+  $('btnExpandAll').addEventListener('click', function () { chart.expandAll(); });
+  $('btnCollapseAll').addEventListener('click', function () { chart.collapseAll(); });
+  $('btnFit').addEventListener('click', function () { chart.fit(); });
+  $('btnExport').addEventListener('click', function () {
+    if (WB.state.view === 'map') WB.exportMapPng(2);
+    else WB.exportChartPng(2);
+  });
+
+  WB.on('order:changed', function () { outline.render(); chart.render(true); mapv.render(true); });
+  WB.on('select', function (id) { outline.scrollTo(id || ''); chart.markSelected(); mapv.markSelected(); });
+
+  var t = WB.tree.totals();
+  $('stCounts').textContent = '部队 ' + t.forces + ' · 单位 ' + t.units + ' · 总人数 ' + WB.fmtNum(t.people) +
+    ' · 装备编制数 ' + WB.fmtNum(t.equip) + (D.notes && D.notes.length ? ' · ' + D.notes.join('；') : '');
+
+  syncLayout();
+  outline.render();
+  chart.render(false);
+  mapv.render(false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+{
+  "_说明": "本文件是编制编辑器的默认类型字典（新项目以此为起点）。界面里「类型字典」可以增删改，改动只影响当前项目；想让它成为所有新项目的默认，请点「存为新项目默认」。levels 里的 senior 表示该层级属于高层单位（自由摆放=仅高层时可拖动）。",
+  "branches": [
+    {
+      "id": "joint",
+      "label": "联合/总部",
+      "short": "联"
+    },
+    {
+      "id": "army",
+      "label": "陆军",
+      "short": "陆"
+    },
+    {
+      "id": "navy",
+      "label": "海军",
+      "short": "海"
+    },
+    {
+      "id": "air",
+      "label": "空军",
+      "short": "空"
+    },
+    {
+      "id": "missile",
+      "label": "火箭军/战略导弹",
+      "short": "箭"
+    },
+    {
+      "id": "space",
+      "label": "航天/天军",
+      "short": "天"
+    },
+    {
+      "id": "support",
+      "label": "支援/后勤",
+      "short": "援"
+    }
+  ],
+  "sides": [
+    {
+      "id": "blue",
+      "label": "友军"
+    },
+    {
+      "id": "red",
+      "label": "敌军"
+    },
+    {
+      "id": "neutral",
+      "label": "中立"
+    },
+    {
+      "id": "unknown",
+      "label": "不明"
+    }
+  ],
+  "readiness": [
+    "现役",
+    "满编",
+    "缺编",
+    "预备役",
+    "动员中",
+    "训练中",
+    "被歼灭",
+    "不明"
+  ],
+  "levels": [
+    {
+      "id": "theater",
+      "label": "战区",
+      "branch": "joint",
+      "echelon": "XXXXXX",
+      "order": 1,
+      "senior": true
+    },
+    {
+      "id": "armygroup",
+      "label": "集团军群",
+      "branch": "army",
+      "echelon": "XXXXX",
+      "order": 2,
+      "senior": true
+    },
+    {
+      "id": "army",
+      "label": "集团军",
+      "branch": "army",
+      "echelon": "XXXX",
+      "order": 3,
+      "senior": true
+    },
+    {
+      "id": "corps",
+      "label": "军",
+      "branch": "army",
+      "echelon": "XXX",
+      "order": 4,
+      "senior": true
+    },
+    {
+      "id": "division",
+      "label": "师/师团",
+      "branch": "army",
+      "echelon": "XX",
+      "order": 5,
+      "senior": false
+    },
+    {
+      "id": "brigade",
+      "label": "旅/旅团",
+      "branch": "army",
+      "echelon": "X",
+      "order": 6,
+      "senior": false
+    },
+    {
+      "id": "regiment",
+      "label": "团/连队",
+      "branch": "army",
+      "echelon": "III",
+      "order": 7,
+      "senior": false
+    },
+    {
+      "id": "battalion",
+      "label": "营/大队",
+      "branch": "army",
+      "echelon": "II",
+      "order": 8,
+      "senior": false
+    },
+    {
+      "id": "company",
+      "label": "连",
+      "branch": "army",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    },
+    {
+      "id": "platoon",
+      "label": "排",
+      "branch": "army",
+      "echelon": "••",
+      "order": 10,
+      "senior": false
+    },
+    {
+      "id": "squad",
+      "label": "班",
+      "branch": "army",
+      "echelon": "•",
+      "order": 11,
+      "senior": false
+    },
+    {
+      "id": "fleet",
+      "label": "舰队",
+      "branch": "navy",
+      "echelon": "XXXX",
+      "order": 3,
+      "senior": true
+    },
+    {
+      "id": "flotilla",
+      "label": "分舰队",
+      "branch": "navy",
+      "echelon": "XXX",
+      "order": 4,
+      "senior": true
+    },
+    {
+      "id": "taskforce",
+      "label": "特混编队/打击群",
+      "branch": "navy",
+      "echelon": "XX",
+      "order": 5,
+      "senior": false
+    },
+    {
+      "id": "navalsquadron",
+      "label": "舰艇中队/大队",
+      "branch": "navy",
+      "echelon": "I",
+      "order": 8,
+      "senior": false
+    },
+    {
+      "id": "ship",
+      "label": "单舰/艇",
+      "branch": "navy",
+      "echelon": "•",
+      "order": 11,
+      "senior": false
+    },
+    {
+      "id": "airforce",
+      "label": "航空队/空军司令部",
+      "branch": "air",
+      "echelon": "XXXX",
+      "order": 3,
+      "senior": true
+    },
+    {
+      "id": "airdivision",
+      "label": "航空师/轰炸机师",
+      "branch": "air",
+      "echelon": "X",
+      "order": 6,
+      "senior": false
+    },
+    {
+      "id": "wing",
+      "label": "联队/航空团",
+      "branch": "air",
+      "echelon": "III",
+      "order": 7,
+      "senior": false
+    },
+    {
+      "id": "group",
+      "label": "大队/群",
+      "branch": "air",
+      "echelon": "II",
+      "order": 8,
+      "senior": false
+    },
+    {
+      "id": "squadron",
+      "label": "中队",
+      "branch": "air",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    },
+    {
+      "id": "flight",
+      "label": "飞行小队",
+      "branch": "air",
+      "echelon": "••",
+      "order": 10,
+      "senior": false
+    },
+    {
+      "id": "command",
+      "label": "指挥部/司令部",
+      "branch": "joint",
+      "echelon": "XXXX",
+      "order": 3,
+      "senior": true
+    },
+    {
+      "id": "center",
+      "label": "中心",
+      "branch": "joint",
+      "echelon": "XX",
+      "order": 5,
+      "senior": false
+    },
+    {
+      "id": "cell",
+      "label": "组/科",
+      "branch": "joint",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    },
+    {
+      "id": "missilebrigade",
+      "label": "导弹旅",
+      "branch": "missile",
+      "echelon": "X",
+      "order": 6,
+      "senior": false
+    },
+    {
+      "id": "missilebattalion",
+      "label": "导弹营",
+      "branch": "missile",
+      "echelon": "II",
+      "order": 8,
+      "senior": false
+    },
+    {
+      "id": "launcher",
+      "label": "发射连",
+      "branch": "missile",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    },
+    {
+      "id": "base",
+      "label": "基地/机场",
+      "branch": "support",
+      "echelon": "XX",
+      "order": 5,
+      "senior": false
+    },
+    {
+      "id": "depot",
+      "label": "仓库/补给站",
+      "branch": "support",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    },
+    {
+      "id": "hospital",
+      "label": "医院",
+      "branch": "support",
+      "echelon": "I",
+      "order": 9,
+      "senior": false
+    }
+  ],
+  "symbols": [
+    {
+      "id": "hq",
+      "label": "指挥部",
+      "branch": "joint"
+    },
+    {
+      "id": "infantry",
+      "label": "步兵",
+      "branch": "army"
+    },
+    {
+      "id": "armor",
+      "label": "装甲/坦克",
+      "branch": "army"
+    },
+    {
+      "id": "mechanized",
+      "label": "机械化步兵",
+      "branch": "army"
+    },
+    {
+      "id": "artillery",
+      "label": "炮兵",
+      "branch": "army"
+    },
+    {
+      "id": "rocket",
+      "label": "火箭炮",
+      "branch": "army"
+    },
+    {
+      "id": "missile",
+      "label": "导弹",
+      "branch": "missile"
+    },
+    {
+      "id": "airdefense",
+      "label": "防空",
+      "branch": "army"
+    },
+    {
+      "id": "engineer",
+      "label": "工兵",
+      "branch": "army"
+    },
+    {
+      "id": "signal",
+      "label": "通信",
+      "branch": "army"
+    },
+    {
+      "id": "recon",
+      "label": "侦察",
+      "branch": "army"
+    },
+    {
+      "id": "airborne",
+      "label": "空降兵",
+      "branch": "army"
+    },
+    {
+      "id": "amphibious",
+      "label": "两栖",
+      "branch": "army"
+    },
+    {
+      "id": "special",
+      "label": "特种作战",
+      "branch": "army"
+    },
+    {
+      "id": "helicopter",
+      "label": "直升机",
+      "branch": "army"
+    },
+    {
+      "id": "aviation",
+      "label": "航空兵/飞机",
+      "branch": "air"
+    },
+    {
+      "id": "uav",
+      "label": "无人机",
+      "branch": "air"
+    },
+    {
+      "id": "transport",
+      "label": "运输",
+      "branch": "support"
+    },
+    {
+      "id": "navy_surface",
+      "label": "水面舰艇",
+      "branch": "navy"
+    },
+    {
+      "id": "navy_sub",
+      "label": "潜艇",
+      "branch": "navy"
+    },
+    {
+      "id": "space",
+      "label": "航天",
+      "branch": "space"
+    },
+    {
+      "id": "radar",
+      "label": "雷达/预警",
+      "branch": "air"
+    },
+    {
+      "id": "ew",
+      "label": "电子战",
+      "branch": "army"
+    },
+    {
+      "id": "cbrn",
+      "label": "核生化",
+      "branch": "army"
+    },
+    {
+      "id": "logistics",
+      "label": "后勤/补给",
+      "branch": "support"
+    },
+    {
+      "id": "medical",
+      "label": "医疗",
+      "branch": "support"
+    },
+    {
+      "id": "airfield",
+      "label": "机场/基地",
+      "branch": "support"
+    },
+    {
+      "id": "mp",
+      "label": "宪兵/警卫",
+      "branch": "support"
+    }
+  ]
+}

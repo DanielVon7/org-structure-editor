@@ -1,0 +1,740 @@
+{
+  "id": "uk",
+  "label": "英国武装力量",
+  "country": "GBR",
+  "side": "blue",
+  "description": "英军典型编成：师 → 装甲步兵旅（团/营混编）+ 航母打击群 + 战斗机大队。",
+  "units": [
+    {
+      "name": "第3师",
+      "type": "division",
+      "symbol": "mechanized",
+      "branch": "army",
+      "personnel": 14000,
+      "commander": "",
+      "garrison": "英国 威尔特郡",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第1装甲步兵旅",
+          "type": "brigade",
+          "symbol": "armor",
+          "branch": "army",
+          "personnel": 5200,
+          "commander": "",
+          "garrison": "英国 约克郡",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "女王皇家骑兵团",
+              "type": "regiment",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 650,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "挑战者3 主战坦克",
+                  "authorized": 44,
+                  "onHand": 42
+                },
+                {
+                  "name": "武士 步战车",
+                  "authorized": 8,
+                  "onHand": 8
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第1营 威尔士近卫团",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "L85A3 步枪",
+                  "authorized": 600,
+                  "onHand": 600
+                },
+                {
+                  "name": "NLAW 反坦克导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2营 约克郡团",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "L85A3 步枪",
+                  "authorized": 600,
+                  "onHand": 590
+                },
+                {
+                  "name": "NLAW 反坦克导弹",
+                  "authorized": 12,
+                  "onHand": 12
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第1营 皇家骑兵团（侦察）",
+              "type": "regiment",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 500,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "阿贾克斯 装甲侦察车",
+                  "authorized": 24,
+                  "onHand": 20
+                },
+                {
+                  "name": "豺狼 装甲车",
+                  "authorized": 24,
+                  "onHand": 24
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家炮兵第1团",
+              "type": "regiment",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "AS90 155mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 17
+                },
+                {
+                  "name": "弓箭手 自行火炮",
+                  "authorized": 6,
+                  "onHand": 6
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家工兵第21团",
+              "type": "regiment",
+              "symbol": "engineer",
+              "branch": "army",
+              "personnel": 550,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "泰坦 装甲工程车",
+                  "authorized": 12,
+                  "onHand": 11
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家后勤团第1营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "MAN 战术卡车",
+                  "authorized": 100,
+                  "onHand": 96
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家通信团第3营",
+              "type": "battalion",
+              "symbol": "signal",
+              "branch": "army",
+              "personnel": 300,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "战术通信节点",
+                  "authorized": 10,
+                  "onHand": 10
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第12装甲旅",
+          "type": "brigade",
+          "symbol": "mechanized",
+          "branch": "army",
+          "personnel": 4600,
+          "commander": "",
+          "garrison": "英国 萨福克",
+          "readiness": "现役",
+          "equipment": [],
+          "custom": [],
+          "notes": "",
+          "children": [
+            {
+              "name": "第1营 皇家坦克团",
+              "type": "regiment",
+              "symbol": "armor",
+              "branch": "army",
+              "personnel": 650,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "挑战者2 主战坦克",
+                  "authorized": 44,
+                  "onHand": 38
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第1营 冷溪近卫团",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "L85A3 步枪",
+                  "authorized": 600,
+                  "onHand": 600
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第2营 皇家燧发枪团",
+              "type": "battalion",
+              "symbol": "infantry",
+              "branch": "army",
+              "personnel": 700,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "L85A3 步枪",
+                  "authorized": 600,
+                  "onHand": 595
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "第1营 皇家枪骑兵团（侦察）",
+              "type": "regiment",
+              "symbol": "recon",
+              "branch": "army",
+              "personnel": 500,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "豺狼 装甲车",
+                  "authorized": 28,
+                  "onHand": 28
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家炮兵第4团",
+              "type": "regiment",
+              "symbol": "artillery",
+              "branch": "army",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "AS90 155mm自行榴弹炮",
+                  "authorized": 18,
+                  "onHand": 16
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            },
+            {
+              "name": "皇家后勤团第2营",
+              "type": "battalion",
+              "symbol": "logistics",
+              "branch": "support",
+              "personnel": 600,
+              "commander": "",
+              "garrison": "",
+              "readiness": "现役",
+              "equipment": [
+                {
+                  "name": "MAN 战术卡车",
+                  "authorized": 90,
+                  "onHand": 88
+                }
+              ],
+              "custom": [],
+              "notes": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "第101后勤旅",
+          "type": "brigade",
+          "symbol": "logistics",
+          "branch": "support",
+          "personnel": 2400,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "MAN 战术卡车",
+              "authorized": 260,
+              "onHand": 250
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第3师通信团",
+          "type": "regiment",
+          "symbol": "signal",
+          "branch": "army",
+          "personnel": 500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "战术通信节点",
+              "authorized": 16,
+              "onHand": 16
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第7防空群",
+          "type": "group",
+          "symbol": "airdefense",
+          "branch": "army",
+          "personnel": 500,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "星光 防空导弹",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "英国航母打击群",
+      "type": "taskforce",
+      "symbol": "navy_surface",
+      "branch": "navy",
+      "personnel": 3200,
+      "commander": "",
+      "garrison": "英国 朴茨茅斯",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "伊丽莎白女王号航空母舰 R08",
+          "type": "ship",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 1450,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "F-35B 舰载战斗机",
+              "authorized": 24,
+              "onHand": 18
+            },
+            {
+              "name": "梅林 反潜直升机",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "45型驱逐舰 无畏号 D32",
+          "type": "ship",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 190,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "紫菀 舰空导弹",
+              "authorized": 48,
+              "onHand": 48
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "45型驱逐舰 钻石号 D34",
+          "type": "ship",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 190,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "紫菀 舰空导弹",
+              "authorized": 48,
+              "onHand": 48
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "23型护卫舰 肯特号 F78",
+          "type": "ship",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 185,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "鱼叉 反舰导弹",
+              "authorized": 8,
+              "onHand": 8
+            },
+            {
+              "name": "战斧 巡航导弹",
+              "authorized": 16,
+              "onHand": 16
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "23型护卫舰 诺森伯兰号 F238",
+          "type": "ship",
+          "symbol": "navy_surface",
+          "branch": "navy",
+          "personnel": 185,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "鱼叉 反舰导弹",
+              "authorized": 8,
+              "onHand": 8
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "机敏级攻击核潜艇 伏击号 S121",
+          "type": "ship",
+          "symbol": "navy_sub",
+          "branch": "navy",
+          "personnel": 100,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "战斧 巡航导弹",
+              "authorized": 12,
+              "onHand": 12
+            },
+            {
+              "name": "旗鱼 鱼雷",
+              "authorized": 30,
+              "onHand": 30
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "潮汐级补给舰 春潮号 A136",
+          "type": "ship",
+          "symbol": "logistics",
+          "branch": "support",
+          "personnel": 280,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "舰载补给物资（吨）",
+              "authorized": 19000,
+              "onHand": 19000
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "第1战斗机大队",
+      "type": "group",
+      "symbol": "aviation",
+      "branch": "air",
+      "personnel": 1800,
+      "commander": "",
+      "garrison": "英国 林肯郡",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第3中队",
+          "type": "squadron",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 220,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "台风 FGR4 战斗机",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第617中队",
+          "type": "squadron",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 220,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "F-35B 战斗机",
+              "authorized": 12,
+              "onHand": 12
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第1中队",
+          "type": "squadron",
+          "symbol": "aviation",
+          "branch": "air",
+          "personnel": 220,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "台风 FGR4 战斗机",
+              "authorized": 12,
+              "onHand": 11
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "第2大队（空运/加油）",
+      "type": "group",
+      "symbol": "transport",
+      "branch": "support",
+      "personnel": 1500,
+      "commander": "",
+      "garrison": "英国 牛津郡",
+      "readiness": "现役",
+      "equipment": [],
+      "custom": [],
+      "notes": "",
+      "children": [
+        {
+          "name": "第99中队",
+          "type": "squadron",
+          "symbol": "transport",
+          "branch": "support",
+          "personnel": 260,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "C-17A 运输机",
+              "authorized": 8,
+              "onHand": 8
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第101中队",
+          "type": "squadron",
+          "symbol": "transport",
+          "branch": "support",
+          "personnel": 280,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "旅行者 加油机",
+              "authorized": 9,
+              "onHand": 9
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        },
+        {
+          "name": "第47中队",
+          "type": "squadron",
+          "symbol": "transport",
+          "branch": "support",
+          "personnel": 200,
+          "commander": "",
+          "garrison": "",
+          "readiness": "现役",
+          "equipment": [
+            {
+              "name": "C-130J 运输机",
+              "authorized": 8,
+              "onHand": 8
+            }
+          ],
+          "custom": [],
+          "notes": "",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "_note": "本模板为典型编制参考示意（人员与装备数量为概略值），请按实际需求自行修改。"
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>组织架构编辑器</title>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/svg.css">
+</head>
+<body>
+<div id="app">
+  <!-- 顶栏 -->
+  <div class="topbar">
+    <span class="brand">组织架构编辑器</span>
+    <span class="project-name" id="projName" title="点击重命名项目"></span>
+    <span class="dirty-dot" id="dirtyDot" title="有未保存的修改"></span>
+    <span class="sep"></span>
+    <button class="btn" id="btnOpen" title="打开已有项目">打开</button>
+    <button class="btn" id="btnNew" title="新建项目">新建项目</button>
+    <button class="btn primary" id="btnSave" title="Ctrl+S">保存</button>
+    <span class="sep"></span>
+    <button class="btn" id="btnTemplates" title="把内置编制模板导入当前项目">导入模板</button>
+    <button class="btn" id="btnNewForce" title="在当前项目新增一支部队">新建部队</button>
+    <button class="btn" id="btnDict" title="编辑本项目的层级、兵种符号、军种、阵营">类型字典</button>
+    <span class="spacer"></span>
+    <button class="btn" id="btnUndo" title="Ctrl+Z">撤销</button>
+    <button class="btn" id="btnRedo" title="Ctrl+Y">重做</button>
+    <span class="sep"></span>
+    <button class="btn" id="btnTheme">配色</button>
+    <button class="btn" id="btnExport">导出</button>
+  </div>
+
+  <div class="main">
+    <!-- 左：编制大纲 -->
+    <div class="side left">
+      <div class="side-header">
+        <span>编制大纲</span>
+        <span class="spacer"></span>
+        <input type="text" id="search" placeholder="搜索单位，回车定位" style="width: 132px" title="输入关键字后按回车，依次定位匹配的单位">
+      </div>
+      <div class="side-body" id="outlineHost"></div>
+    </div>
+
+    <!-- 中：架构图 / 地图 -->
+    <div class="center">
+      <div class="tabs">
+        <div class="tab active" data-view="chart">架构图</div>
+        <div class="tab" data-view="map">地图</div>
+        <span class="spacer"></span>
+        <span class="muted tiny" id="viewHint"></span>
+      </div>
+
+      <div class="toolbar" id="chartToolbar">
+        <span class="muted tiny">布局</span>
+        <div class="btn-group" id="layoutGroup">
+          <button class="btn sm active" data-layout="down">纵向</button>
+          <button class="btn sm" data-layout="right">横向</button>
+          <button class="btn sm" data-layout="mind">脑图</button>
+        </div>
+        <span class="sep"></span>
+        <button class="btn sm" id="btnExpandAll">全部展开</button>
+        <button class="btn sm" id="btnCollapseAll">全部折叠</button>
+        <select id="selCollapseLevel" style="width: 118px" title="只显示到第几层">
+          <option value="">折叠到层级…</option>
+          <option value="1">第 1 层</option>
+          <option value="2">第 2 层</option>
+          <option value="3">第 3 层</option>
+          <option value="4">第 4 层</option>
+          <option value="5">第 5 层</option>
+        </select>
+        <span class="sep"></span>
+        <button class="btn sm" id="btnFit">适应窗口</button>
+        <button class="btn sm" id="btnZoomOut">－</button>
+        <button class="btn sm" id="btnZoomIn">＋</button>
+        <span class="sep"></span>
+        <label class="check"><input type="checkbox" id="chkSymbol" checked><span>显示军标</span></label>
+        <span class="sep"></span>
+        <span class="muted tiny">自由摆放</span>
+        <select id="selFreeMode" style="width: 132px" title="开启后可直接拖动卡片改变位置，下属单位跟随移动">
+          <option value="off">关（拖动=改隶属）</option>
+          <option value="senior">仅高层单位可移动</option>
+          <option value="all">全部单位可移动</option>
+        </select>
+        <button class="btn sm" id="btnTidy" title="清除所有自由摆放的偏移，恢复自动布局">一键规整</button>
+      </div>
+
+      <div class="toolbar" id="mapToolbar" style="display:none">
+        <span class="muted tiny">底图</span>
+        <select id="selMap" style="width: 190px"></select>
+        <button class="btn sm" id="btnMapImport">导入地图</button>
+        <button class="btn sm" id="btnMapCalibrate">标定经纬度</button>
+        <button class="btn sm" id="btnMapRename">重命名</button>
+        <button class="btn sm danger" id="btnMapDelete">删除</button>
+        <span class="sep"></span>
+        <label class="check"><input type="checkbox" id="chkMapNames" checked><span>名称</span></label>
+        <label class="check"><input type="checkbox" id="chkMapLines" checked><span>指挥线</span></label>
+        <label class="check"><input type="checkbox" id="chkMapGrid" checked><span>经纬网</span></label>
+        <span class="sep"></span>
+        <span class="muted tiny">军标大小</span>
+        <input type="range" id="rngSymScale" min="0.4" max="2.5" step="0.1" value="1" style="width: 90px">
+        <button class="btn sm" id="btnMapFit">适应窗口</button>
+      </div>
+
+      <div class="view" id="viewChart"><div id="chartHost" style="position:absolute;inset:0"></div></div>
+      <div class="view hidden" id="viewMap"><div id="mapHost" style="position:absolute;inset:0"></div></div>
+    </div>
+
+    <!-- 右：属性面板 -->
+    <div class="side right">
+      <div class="side-header"><span>属性</span></div>
+      <div class="side-body" id="panelHost"></div>
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <span id="stProject"></span>
+    <span id="stCounts"></span>
+    <span id="stDirty"></span>
+    <span id="stVersion" class="muted"></span>
+    <span class="spacer"></span>
+    <span id="stMsg" class="muted"></span>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/api.js"></script>
+<script src="js/symbols.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/mapview.js"></script>
+<script src="js/outline.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/dict.js"></script>
+<script src="js/exporter.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
